@@ -27,6 +27,12 @@ func TestEmptyStartup(t *testing.T) {
 	ng, err := txn.Current("foo")
 	require.NoError(t, err)
 	require.Nil(t, ng)
+
+	name, err := GenerateName(txn)
+	require.NoError(t, err)
+	normalized, err := ValidateName(name)
+	require.NoError(t, err)
+	require.Equal(t, name, normalized)
 }
 
 func TestNodeLocking(t *testing.T) {
