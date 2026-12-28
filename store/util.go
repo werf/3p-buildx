@@ -5,7 +5,7 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/docker/docker/pkg/namesgenerator"
+	"github.com/docker/buildx/store/internal/namesgenerator"
 	"github.com/pkg/errors"
 )
 
